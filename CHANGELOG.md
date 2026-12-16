@@ -1,5 +1,9 @@
 # Change Log
 
+## [Unreleased]
+## Changed
+- fixed errors in the German, Spanish, French and Italian translations
+
 ## 4.2.0
 ## Added
 - compatible with JIRA 10.7.4
