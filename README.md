@@ -24,7 +24,7 @@ This app enables users to view, edit, and collaborate on office documents direct
 * **WORD**: DOC, DOCM, DOCX, DOT, DOTM, DOTX, EPUB, FB2, FODT, HTM, HTML, HWP, HWPX, MD, MHT, MHTML, ODT, OTT, PAGES, RTF, STW, SXW, TXT, WPS, WPT, XML
 * **CELL**: CSV, ET, ETT, FODS, NUMBERS, ODS, OTS, SXC, XLS, XLSM, XLSX, XLT, XLTM, XLTX
 * **SLIDE**: DPS, DPT, FODP, KEY, ODG, ODP, OTP, POT, POTM, POTX, PPS, PPSM, PPSX, PPT, PPTM, PPTX, SXI
-* **PDF**: DJVU, DOCXF, OFORM, OXPS, PDF, XPS
+* **PDF**: DJVU, OXPS, PDF, XPS
 * **DIAGRAM**: VSDM, VSDX, VSSM, VSSX, VSTM, VSTX
 
 **For editing:**
@@ -48,16 +48,16 @@ You can deploy either version below:
 
 ### 🖥️ Self-hosted version
 
-- **Community Edition (Free):** [Docker guide](https://github.com/onlyoffice/Docker-DocumentServer) or [manual installation](https://helpcenter.onlyoffice.com/docs/installation/docs-community-install-ubuntu.aspx)
+- **Community Edition (Free):** [Docker guide](https://github.com/onlyoffice/Docker-DocumentServer) or [manual installation](https://helpcenter.onlyoffice.com/docs/installation/community/linux/installing/install-ubuntu)
 - **Enterprise Edition:** [Installation guide](https://helpcenter.onlyoffice.com/docs/installation/enterprise)
 
 Community Edition vs Enterprise Edition comparison can be found [here](#onlyoffice-docs-editions).
 
 ### ☁️ Cloud option
 
-If you prefer not to host and maintain your own server, use **ONLYOFFICE Docs Cloud**, which requires neither installation nor configuration.
+If you prefer not to host and maintain your own server, use **ONLYOFFICE Docs Connect**, which requires neither installation nor configuration.
 
-👉 [Get started here](https://www.onlyoffice.com/docs-registration)
+👉 [Get started here](https://www.onlyoffice.com/signup)
 
 ## Installing ONLYOFFICE app for Jira
 
@@ -143,7 +143,7 @@ The table below will help you to make the right choice.
 | Pricing and licensing | Community Edition | Enterprise Edition |
 | ------------- | ------------- | ------------- |
 | | [Get it now](https://www.onlyoffice.com/download-community?utm_source=github&utm_medium=cpc&utm_campaign=GitHubJira#docs-community)  | [Start Free Trial](https://www.onlyoffice.com/download?utm_source=github&utm_medium=cpc&utm_campaign=GitHubJira#docs-enterprise)  |
-| Cost  | FREE  | [Go to the pricing page](https://www.onlyoffice.com/docs-enterprise-prices?utm_source=github&utm_medium=cpc&utm_campaign=GitHubJira)  |
+| Cost  | FREE  | [Go to the pricing page](https://www.onlyoffice.com/pricing?utm_source=github&utm_medium=cpc&utm_campaign=GitHubJira)  |
 | Number of users | up to 20 recommended | As in chosen pricing plan |
 | License | GNU AGPL v.3 | Proprietary |
 | **Support** | **Community Edition** | **Enterprise Edition** |
